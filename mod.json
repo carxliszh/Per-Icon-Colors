@@ -1,0 +1,11 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "prototype.per-icon-colors",
+  "name": "Per-Icon Colors",
+  "version": "v0.1.0",
+  "developer": "Prototype",
+  "description": "Assign independent primary and secondary colors to individual Geometry Dash icons."
+}
